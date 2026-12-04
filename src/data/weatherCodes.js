@@ -1,5 +1,3 @@
-// Open-Meteo returns WMO weather codes. Map each to a label and a "sky" group
-// that drives the background colour of the main panel.
 const GROUPS = [
   { codes: [0], label: "Clear sky", sky: "clear" },
   { codes: [1], label: "Mostly clear", sky: "clear" },

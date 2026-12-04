@@ -1,5 +1,4 @@
-// Open-Meteo: free REST API, no API key required.
-// Docs: https://open-meteo.com/en/docs
+
 const BASE_URL = "https://api.open-meteo.com/v1/forecast";
 
 export async function fetchWeather(city, signal) {
